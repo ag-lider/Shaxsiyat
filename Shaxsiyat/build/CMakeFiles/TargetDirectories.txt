@@ -1,0 +1,5 @@
+C:/Users/i7/OneDrive/Desktop/Shaxsiyat/build/CMakeFiles/Shaxsiyat.dir
+C:/Users/i7/OneDrive/Desktop/Shaxsiyat/build/CMakeFiles/edit_cache.dir
+C:/Users/i7/OneDrive/Desktop/Shaxsiyat/build/CMakeFiles/rebuild_cache.dir
+C:/Users/i7/OneDrive/Desktop/Shaxsiyat/build/CMakeFiles/Shaxsiyat_autogen_timestamp_deps.dir
+C:/Users/i7/OneDrive/Desktop/Shaxsiyat/build/CMakeFiles/Shaxsiyat_autogen.dir

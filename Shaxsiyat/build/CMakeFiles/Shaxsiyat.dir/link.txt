@@ -1,0 +1,3 @@
+C:\msys64\ucrt64\bin\cmake.exe -E rm -f CMakeFiles\Shaxsiyat.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\Shaxsiyat.dir/objects.a @CMakeFiles\Shaxsiyat.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\Shaxsiyat.dir/objects.a -Wl,--no-whole-archive -o Shaxsiyat.exe -Wl,--out-implib,libShaxsiyat.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Shaxsiyat.dir\linkLibs.rsp

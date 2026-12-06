@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/i7/OneDrive/Desktop/Shaxsiyat/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\Shaxsiyat.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Shaxsiyat.dir\\Shaxsiyat_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\i7\\OneDrive\\Desktop\\Shaxsiyat\\build\\Shaxsiyat_autogen\\mocs_compilation.cpp",
+  "file": "C:/Users/i7/OneDrive/Desktop/Shaxsiyat/build/Shaxsiyat_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/Shaxsiyat.dir/Shaxsiyat_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/i7/OneDrive/Desktop/Shaxsiyat/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\Shaxsiyat.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Shaxsiyat.dir\\main.cpp.obj -c C:\\Users\\i7\\OneDrive\\Desktop\\Shaxsiyat\\main.cpp",
+  "file": "C:/Users/i7/OneDrive/Desktop/Shaxsiyat/main.cpp",
+  "output": "CMakeFiles/Shaxsiyat.dir/main.cpp.obj"
+}
+]
